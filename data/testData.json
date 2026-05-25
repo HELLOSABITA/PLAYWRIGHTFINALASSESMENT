@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "email": "padhi2009sabita@gmail.com",
+      "password": "Test1234",
+      "username": "Sabita"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Blue Top",
+      "index": 0
+    },
+    {
+      "id": 2,
+      "name": "Men Tshirt",
+      "index": 1
+    },
+    {
+      "id": 3,
+      "name": "Sleeveless Dress",
+      "index": 2
+    }
+  ],
+  "payment": {
+    "nameOnCard": "Sabita Padhi",
+    "cardNumber": "4111111111111111",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2028"
+  },
+  "address": {
+    "firstName": "Sabita",
+    "lastName": "Padhi",
+    "company": "TCS",
+    "address1": "123 Test Street",
+    "address2": "Apt 4B",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Pune",
+    "zipcode": "411001",
+    "mobileNumber": "1234567890"
+  }
+}

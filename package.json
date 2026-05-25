@@ -1,0 +1,16 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation for automationexercise.com",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "setup:auth": "npx playwright test auth.setup.ts --project=setup"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
